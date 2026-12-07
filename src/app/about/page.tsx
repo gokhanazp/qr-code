@@ -5,7 +5,7 @@ import { Metadata } from 'next'
 import { Building2, Users, Target, Award, Globe, Zap } from 'lucide-react';
 import { getTranslations, getLocale } from 'next-intl/server'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.NEXT_PUBLIC_BASE_URL || 'https://qr-code-gamma-neon.vercel.app'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.NEXT_PUBLIC_BASE_URL || 'https://www.qrcodeshine.com'
 
 // Dinamik SEO Metadata - Dil bazlı
 export async function generateMetadata(): Promise<Metadata> {

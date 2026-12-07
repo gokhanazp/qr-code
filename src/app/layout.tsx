@@ -9,7 +9,6 @@ import { createClient } from '@/lib/supabase/server';
 import { Header, Footer } from '@/components/layout';
 import { MainJsonLd } from '@/components/seo/JsonLd';
 import { GoogleAnalytics } from '@/components/analytics/GoogleAnalytics';
-import { Analytics } from '@vercel/analytics/next';
 import { headers } from 'next/headers';
 import "./globals.css";
 
@@ -20,7 +19,7 @@ const inter = Inter({
 });
 
 // Site URL'si
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.NEXT_PUBLIC_BASE_URL || 'https://qr-code-gamma-neon.vercel.app'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.NEXT_PUBLIC_BASE_URL || 'https://www.qrcodeshine.com'
 
 // Dinamik SEO Metadata - Dil bazlı title ve description
 export async function generateMetadata(): Promise<Metadata> {
@@ -185,8 +184,6 @@ export default async function RootLayout({
           {!hideHeaderFooter && <Footer />}
         </NextIntlClientProvider>
 
-        {/* Vercel Analytics */}
-        <Analytics />
       </body>
     </html>
   );

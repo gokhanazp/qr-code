@@ -6,7 +6,7 @@ import Link from 'next/link'
 import { getTranslations, getLocale } from 'next-intl/server'
 import { useTranslations } from 'next-intl'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.NEXT_PUBLIC_BASE_URL || 'https://qr-code-gamma-neon.vercel.app'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.NEXT_PUBLIC_BASE_URL || 'https://www.qrcodeshine.com'
 
 // Dinamik SEO Metadata - Dil bazlı
 export async function generateMetadata(): Promise<Metadata> {

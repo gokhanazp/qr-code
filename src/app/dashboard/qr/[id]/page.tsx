@@ -110,7 +110,7 @@ export default async function QRCodeDetailPage({ params }: PageProps) {
   } catch { /* ignore parse errors */ }
 
   // QR içeriğini al - APP tipi için landing page URL'si kullan
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.NEXT_PUBLIC_APP_URL || 'https://qr-code-gamma-neon.vercel.app'
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || process.env.NEXT_PUBLIC_APP_URL || 'https://www.qrcodeshine.com'
 
   // localhost URL'lerini düzelt (Fix localhost URLs)
   const fixLocalhostUrl = (url: string): string => {
